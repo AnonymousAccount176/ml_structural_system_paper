@@ -64,9 +64,6 @@ The input needs footprint polygons and, for training, the surveyed structural sy
 
 ## Example
 
-> [!WARNING]
-> Until the peer-reviewed version of the paper is published, the footprints without a survey label in the example data are not the real ones. Their geometry, height and other attributes have been altered, so they look similar to the buildings of the area but do not match them. The 758 surveyed buildings are real.
-
 `examples/ensanche_quisquella/` trains and tests three models on 758 surveyed buildings in Santo Domingo and draws the maps above. Its data are downloaded from the paper repository on the first run:
 
 ```bash
@@ -85,4 +82,4 @@ uv run pytest
 
 ## License
 
-[European Union Public Licence v1.2 (EUPL-1.2)](LICENSE). The example data are the paper's Ensanche Quisqueya survey, downloaded from the paper repository, with the unlabeled footprints altered (see above).
+[European Union Public Licence v1.2 (EUPL-1.2)](LICENSE). The example data are the paper's Ensanche Quisqueya survey, downloaded from the paper repository, with the unlabeled footprints altered.

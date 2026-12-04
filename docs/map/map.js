@@ -198,7 +198,7 @@ function addLayers() {
     if (l["source-layer"] === "building") map.setLayoutProperty(l.id, "visibility", "none");
   }
   map.addSource("b", { type: "vector", url: tilesUrl(state.city), promoteId: { [LAYER]: "k" },
-    attribution: "Buildings: field surveys of the paper, partly Microsoft Building Footprints. Until the paper is published, the shapes and attributes of unsurveyed buildings are altered" });
+    attribution: "Buildings: field surveys of the paper, partly Microsoft Building Footprints" });
   // Below the basemap's labels, so place names stay readable.
   const firstLabel = map.getStyle().layers.find((l) => l.type === "symbol")?.id;
   const common = { source: "b", "source-layer": LAYER };
