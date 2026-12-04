@@ -1,0 +1,217 @@
+{
+  "base_cities": {
+    "Guatemala": {
+      "class_names": {
+        "0": "ADO",
+        "1": "CR",
+        "2": "M"
+      },
+      "n_test": 892,
+      "ranking": [
+        {
+          "macro_f1": 0.5996914116036374,
+          "accuracy": 0.8834080717488789,
+          "cohen_kappa": 0.45256697745780716,
+          "tss_macro": 0.3638876251139202,
+          "model": "HistGradientBoosting"
+        },
+        {
+          "macro_f1": 0.599514170949963,
+          "accuracy": 0.8385650224215246,
+          "cohen_kappa": 0.3983136593591906,
+          "tss_macro": 0.41393358048376844,
+          "model": "CatBoost"
+        },
+        {
+          "macro_f1": 0.5981270023823214,
+          "accuracy": 0.8654708520179372,
+          "cohen_kappa": 0.414390756302521,
+          "tss_macro": 0.3732714130191912,
+          "model": "RandomForest"
+        },
+        {
+          "macro_f1": 0.5505604181506526,
+          "accuracy": 0.8553811659192825,
+          "cohen_kappa": 0.3971141452986975,
+          "tss_macro": 0.3594709465691723,
+          "model": "LogisticRegression"
+        },
+        {
+          "macro_f1": 0.5430012425426839,
+          "accuracy": 0.8419282511210763,
+          "cohen_kappa": 0.34991471545976127,
+          "tss_macro": 0.3195503022381272,
+          "model": "XGBoost"
+        }
+      ],
+      "majority_baseline": {
+        "macro_f1": 0.30972388955582236,
+        "accuracy": 0.8677130044843049,
+        "cohen_kappa": 0.0,
+        "tss_macro": 0.0
+      },
+      "unanimous_agreement": {
+        "n_test": 892,
+        "n_unanimous": 735,
+        "pct_unanimous": 82.39910313901345,
+        "n_unanimous_wrong": 59,
+        "pct_of_test_unanimous_wrong": 6.614349775784753,
+        "pct_of_unanimous_wrong": 8.027210884353742,
+        "confusion_pairs": {
+          "CR->M": 23,
+          "ADO->M": 20,
+          "M->CR": 15,
+          "ADO->CR": 1
+        }
+      }
+    },
+    "San Jose": {
+      "class_names": {
+        "0": "CR",
+        "1": "M",
+        "2": "S"
+      },
+      "n_test": 1354,
+      "ranking": [
+        {
+          "macro_f1": 0.7021753061784647,
+          "accuracy": 0.9438700147710487,
+          "cohen_kappa": 0.5533079537611397,
+          "tss_macro": 0.5324184293155515,
+          "model": "RandomForest"
+        },
+        {
+          "macro_f1": 0.6656318699718338,
+          "accuracy": 0.9431314623338257,
+          "cohen_kappa": 0.4970937383930424,
+          "tss_macro": 0.43013274355369363,
+          "model": "CatBoost"
+        },
+        {
+          "macro_f1": 0.6459881137838223,
+          "accuracy": 0.9209748892171344,
+          "cohen_kappa": 0.4497147501880142,
+          "tss_macro": 0.4996955654630058,
+          "model": "LogisticRegression"
+        },
+        {
+          "macro_f1": 0.6401013283659975,
+          "accuracy": 0.9239290989660266,
+          "cohen_kappa": 0.4932027051089638,
+          "tss_macro": 0.5525602452382913,
+          "model": "XGBoost"
+        },
+        {
+          "macro_f1": 0.6140838261895598,
+          "accuracy": 0.9062038404726735,
+          "cohen_kappa": 0.3995900852301494,
+          "tss_macro": 0.488306105779528,
+          "model": "HistGradientBoosting"
+        }
+      ],
+      "majority_baseline": {
+        "macro_f1": 0.32147864882090504,
+        "accuracy": 0.931314623338257,
+        "cohen_kappa": 0.0,
+        "tss_macro": 0.0
+      },
+      "unanimous_agreement": {
+        "n_test": 1354,
+        "n_unanimous": 1155,
+        "pct_unanimous": 85.30280649926145,
+        "n_unanimous_wrong": 21,
+        "pct_of_test_unanimous_wrong": 1.55096011816839,
+        "pct_of_unanimous_wrong": 1.8181818181818181,
+        "confusion_pairs": {
+          "CR->M": 13,
+          "S->M": 5,
+          "M->S": 3
+        }
+      }
+    },
+    "Santo Domingo": {
+      "class_names": {
+        "0": "CR",
+        "1": "M"
+      },
+      "n_test": 225,
+      "ranking": [
+        {
+          "macro_f1": 0.9535411934751188,
+          "accuracy": 0.9644444444444444,
+          "cohen_kappa": 0.9072356215213357,
+          "tss_macro": 0.870967741935484,
+          "model": "LogisticRegression"
+        },
+        {
+          "macro_f1": 0.945409549689441,
+          "accuracy": 0.9555555555555556,
+          "cohen_kappa": 0.8908614668218859,
+          "tss_macro": 0.9086681179497329,
+          "model": "RandomForest"
+        },
+        {
+          "macro_f1": 0.9412593984962405,
+          "accuracy": 0.9555555555555556,
+          "cohen_kappa": 0.8828247057598166,
+          "tss_macro": 0.838709677419355,
+          "model": "HistGradientBoosting"
+        },
+        {
+          "macro_f1": 0.9338624338624338,
+          "accuracy": 0.9466666666666667,
+          "cohen_kappa": 0.8677378269814833,
+          "tss_macro": 0.8764100534336037,
+          "model": "CatBoost"
+        },
+        {
+          "macro_f1": 0.9242788461538463,
+          "accuracy": 0.9377777777777778,
+          "cohen_kappa": 0.8486886348352387,
+          "tss_macro": 0.8741341777162082,
+          "model": "XGBoost"
+        }
+      ],
+      "majority_baseline": {
+        "macro_f1": 0.42010309278350516,
+        "accuracy": 0.7244444444444444,
+        "cohen_kappa": 0.0,
+        "tss_macro": 0.0
+      },
+      "unanimous_agreement": {
+        "n_test": 225,
+        "n_unanimous": 205,
+        "pct_unanimous": 91.11111111111111,
+        "n_unanimous_wrong": 3,
+        "pct_of_test_unanimous_wrong": 1.3333333333333335,
+        "pct_of_unanimous_wrong": 1.4634146341463417,
+        "confusion_pairs": {
+          "CR->M": 3
+        }
+      }
+    }
+  },
+  "height_cohens_d": {
+    "Guatemala": {
+      "pair": [
+        "CR",
+        "M"
+      ],
+      "height": 1.1043726944260845
+    },
+    "Santo Domingo": {
+      "pair": [
+        "CR",
+        "M"
+      ],
+      "height": 3.351884243658953
+    },
+    "San Jose": {
+      "pair": [
+        "S",
+        "M"
+      ],
+      "height": 0.8301956537021155
+    }
+  }
+}

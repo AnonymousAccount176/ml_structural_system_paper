@@ -1,0 +1,544 @@
+{
+  "base_cities": {
+    "Guatemala": {
+      "best_model": "HistGradientBoosting",
+      "macro_f1": 0.5996914116036374
+    },
+    "San Jose": {
+      "best_model": "RandomForest",
+      "macro_f1": 0.7021753061784647
+    },
+    "Santo Domingo": {
+      "best_model": "LogisticRegression",
+      "macro_f1": 0.9535411934751188
+    }
+  },
+  "transfer": {
+    "loo_guatemala": {
+      "present_labels": [
+        0,
+        1
+      ],
+      "ranking": [
+        {
+          "macro_f1": 0.738430492030492,
+          "accuracy": 0.9166479442821838,
+          "cohen_kappa": 0.4795617191988637,
+          "tss_macro": 0.39988216050978975,
+          "model": "LogisticRegression"
+        },
+        {
+          "macro_f1": 0.7156928252770699,
+          "accuracy": 0.9141765895304426,
+          "cohen_kappa": 0.4362007826887966,
+          "tss_macro": 0.3457070054052691,
+          "model": "RandomForest"
+        },
+        {
+          "macro_f1": 0.7085073327063085,
+          "accuracy": 0.9155246012132106,
+          "cohen_kappa": 0.4236961523866195,
+          "tss_macro": 0.3233506150569645,
+          "model": "CatBoost"
+        },
+        {
+          "macro_f1": 0.7015346397053714,
+          "accuracy": 0.913277915075264,
+          "cohen_kappa": 0.40978877129532176,
+          "tss_macro": 0.31348931034990235,
+          "model": "XGBoost"
+        },
+        {
+          "macro_f1": 0.7011800453105201,
+          "accuracy": 0.9108065603235228,
+          "cohen_kappa": 0.40788976789025044,
+          "tss_macro": 0.3198995263293998,
+          "model": "HistGradientBoosting"
+        }
+      ],
+      "majority_baseline": {
+        "macro_f1": 0.47156595037397603,
+        "accuracy": 0.8923837339923613,
+        "cohen_kappa": 0.0,
+        "tss_macro": 0.0
+      },
+      "kind": "loo",
+      "city": "Guatemala",
+      "n_test": 4451,
+      "present_class_names": [
+        "CR",
+        "M"
+      ],
+      "shared_classes": [
+        "CR",
+        "M"
+      ],
+      "delta_f1": {
+        "transfer_f1_shared": 0.738430492030492,
+        "base_model": "HistGradientBoosting",
+        "base_f1_shared": 0.7373749552432938,
+        "delta": 0.0010555367871982746
+      }
+    },
+    "loo_san_jose": {
+      "present_labels": [
+        0,
+        1,
+        2
+      ],
+      "ranking": [
+        {
+          "macro_f1": 0.44451599402606856,
+          "accuracy": 0.8781175771971497,
+          "cohen_kappa": 0.1642765780991965,
+          "tss_macro": 0.16356319228898433,
+          "model": "XGBoost"
+        },
+        {
+          "macro_f1": 0.4340212859133981,
+          "accuracy": 0.8957838479809976,
+          "cohen_kappa": 0.14069454287739191,
+          "tss_macro": 0.11211280628787242,
+          "model": "LogisticRegression"
+        },
+        {
+          "macro_f1": 0.41713431039489385,
+          "accuracy": 0.7406472684085511,
+          "cohen_kappa": 0.05682066644395878,
+          "tss_macro": 0.21386887340489577,
+          "model": "HistGradientBoosting"
+        },
+        {
+          "macro_f1": 0.4084535550367327,
+          "accuracy": 0.6826009501187649,
+          "cohen_kappa": 0.03997866851539533,
+          "tss_macro": 0.34091318609561655,
+          "model": "RandomForest"
+        },
+        {
+          "macro_f1": 0.39404358167337383,
+          "accuracy": 0.6435570071258907,
+          "cohen_kappa": 0.03790765442633104,
+          "tss_macro": 0.3336381720600869,
+          "model": "CatBoost"
+        }
+      ],
+      "majority_baseline": {
+        "macro_f1": 0.3258449706537138,
+        "accuracy": 0.9560570071258907,
+        "cohen_kappa": 0.0,
+        "tss_macro": 0.0
+      },
+      "kind": "loo",
+      "city": "San Jose",
+      "n_test": 6736,
+      "present_class_names": [
+        "ADO",
+        "CR",
+        "M"
+      ],
+      "shared_classes": [
+        "CR",
+        "M"
+      ],
+      "delta_f1": {
+        "transfer_f1_shared": 0.6667739910391028,
+        "base_model": "RandomForest",
+        "base_f1_shared": 0.8003893960493063,
+        "delta": -0.13361540501020341
+      }
+    },
+    "loo_santo_domingo": {
+      "present_labels": [
+        1,
+        2,
+        3
+      ],
+      "ranking": [
+        {
+          "macro_f1": 0.5555984105556627,
+          "accuracy": 0.8376421923474664,
+          "cohen_kappa": 0.6540825905470189,
+          "tss_macro": 0.47043528239868254,
+          "model": "HistGradientBoosting"
+        },
+        {
+          "macro_f1": 0.5511965302912295,
+          "accuracy": 0.8324715615305067,
+          "cohen_kappa": 0.6528227790311643,
+          "tss_macro": 0.4834273819586344,
+          "model": "XGBoost"
+        },
+        {
+          "macro_f1": 0.5237944945420029,
+          "accuracy": 0.7911065149948294,
+          "cohen_kappa": 0.5610826989277271,
+          "tss_macro": 0.41009560486665314,
+          "model": "RandomForest"
+        },
+        {
+          "macro_f1": 0.5236207433314124,
+          "accuracy": 0.7931747673216132,
+          "cohen_kappa": 0.5502158219840738,
+          "tss_macro": 0.38821866548489553,
+          "model": "CatBoost"
+        },
+        {
+          "macro_f1": 0.47929622855151993,
+          "accuracy": 0.7197518097207859,
+          "cohen_kappa": 0.47116028833657575,
+          "tss_macro": 0.3824077957168542,
+          "model": "LogisticRegression"
+        }
+      ],
+      "majority_baseline": {
+        "macro_f1": 0.26994871794871794,
+        "accuracy": 0.6804550155118925,
+        "cohen_kappa": 0.0,
+        "tss_macro": 0.0
+      },
+      "kind": "loo",
+      "city": "Santo Domingo",
+      "n_test": 967,
+      "present_class_names": [
+        "CR",
+        "M",
+        "S"
+      ],
+      "shared_classes": [
+        "CR",
+        "M"
+      ],
+      "delta_f1": {
+        "transfer_f1_shared": 0.833397615833494,
+        "base_model": "LogisticRegression",
+        "base_f1_shared": 0.9535411934751188,
+        "delta": -0.12014357764162475
+      }
+    },
+    "zona1_to_zona10": {
+      "present_labels": [
+        0,
+        1
+      ],
+      "ranking": [
+        {
+          "macro_f1": 0.7308510436208446,
+          "accuracy": 0.9058796188705555,
+          "cohen_kappa": 0.46212084969791434,
+          "tss_macro": 0.43008596778678343,
+          "model": "LogisticRegression"
+        },
+        {
+          "macro_f1": 0.5470486911586878,
+          "accuracy": 0.662561003950732,
+          "cohen_kappa": 0.18311120199339004,
+          "tss_macro": 0.4022981043884706,
+          "model": "HistGradientBoosting"
+        },
+        {
+          "macro_f1": 0.47197101290707577,
+          "accuracy": 0.545433418545201,
+          "cohen_kappa": 0.12135177485173465,
+          "tss_macro": 0.3339099371959473,
+          "model": "RandomForest"
+        },
+        {
+          "macro_f1": 0.36963366759110206,
+          "accuracy": 0.39274924471299094,
+          "cohen_kappa": 0.08092299576032769,
+          "tss_macro": 0.28437332677640326,
+          "model": "XGBoost"
+        },
+        {
+          "macro_f1": 0.18045111969225486,
+          "accuracy": 0.18103648617243784,
+          "cohen_kappa": 0.016960219482295202,
+          "tss_macro": 0.07514942676652203,
+          "model": "CatBoost"
+        }
+      ],
+      "majority_baseline": {
+        "macro_f1": 0.4722835418199657,
+        "accuracy": 0.8949570067394841,
+        "cohen_kappa": 0.0,
+        "tss_macro": 0.0
+      },
+      "kind": "district",
+      "city": "Guatemala",
+      "n_test": 4303,
+      "present_class_names": [
+        "CR",
+        "M"
+      ],
+      "shared_classes": [
+        "CR",
+        "M"
+      ],
+      "delta_f1": {
+        "transfer_f1_shared": 0.7308510436208446,
+        "base_model": "HistGradientBoosting",
+        "base_f1_shared": 0.7373749552432938,
+        "delta": -0.006523911622449141
+      }
+    },
+    "mata_redonda_to_san_jose_sample": {
+      "present_labels": [
+        0,
+        1
+      ],
+      "ranking": [
+        {
+          "macro_f1": 0.721554616398896,
+          "accuracy": 0.957901554404145,
+          "cohen_kappa": 0.44311077786787056,
+          "tss_macro": 0.4466387244946115,
+          "model": "HistGradientBoosting"
+        },
+        {
+          "macro_f1": 0.6738483923562832,
+          "accuracy": 0.9305375647668394,
+          "cohen_kappa": 0.3513875560603983,
+          "tss_macro": 0.5017621745954619,
+          "model": "LogisticRegression"
+        },
+        {
+          "macro_f1": 0.652193098681244,
+          "accuracy": 0.905440414507772,
+          "cohen_kappa": 0.3162398865879825,
+          "tss_macro": 0.5831298262295195,
+          "model": "CatBoost"
+        },
+        {
+          "macro_f1": 0.6181512309082251,
+          "accuracy": 0.8762953367875648,
+          "cohen_kappa": 0.259055421538419,
+          "tss_macro": 0.5766865804164758,
+          "model": "XGBoost"
+        },
+        {
+          "macro_f1": 0.6085318292774471,
+          "accuracy": 0.868199481865285,
+          "cohen_kappa": 0.2430513291754286,
+          "tss_macro": 0.5642810949882371,
+          "model": "RandomForest"
+        }
+      ],
+      "majority_baseline": {
+        "macro_f1": 0.4900503674345636,
+        "accuracy": 0.9609779792746114,
+        "cohen_kappa": 0.0,
+        "tss_macro": 0.0
+      },
+      "kind": "district",
+      "city": "San Jose",
+      "n_test": 6176,
+      "present_class_names": [
+        "CR",
+        "M"
+      ],
+      "shared_classes": [
+        "CR",
+        "M"
+      ],
+      "delta_f1": {
+        "transfer_f1_shared": 0.721554616398896,
+        "base_model": "RandomForest",
+        "base_f1_shared": 0.8003893960493063,
+        "delta": -0.0788347796504103
+      }
+    },
+    "ensanche_quisquella_to_santo_domingo_center": {
+      "present_labels": [
+        0,
+        1
+      ],
+      "ranking": [
+        {
+          "macro_f1": 0.9189396849788705,
+          "accuracy": 0.9289099526066351,
+          "cohen_kappa": 0.8380825702153782,
+          "tss_macro": 0.8184452438049559,
+          "model": "LogisticRegression"
+        },
+        {
+          "macro_f1": 0.9059048818236668,
+          "accuracy": 0.919431279620853,
+          "cohen_kappa": 0.8126403760773048,
+          "tss_macro": 0.7772781774580335,
+          "model": "HistGradientBoosting"
+        },
+        {
+          "macro_f1": 0.8939333809561605,
+          "accuracy": 0.909952606635071,
+          "cohen_kappa": 0.7891220872126663,
+          "tss_macro": 0.7495003996802558,
+          "model": "CatBoost"
+        },
+        {
+          "macro_f1": 0.880656108597285,
+          "accuracy": 0.8957345971563981,
+          "cohen_kappa": 0.7617043121149898,
+          "tss_macro": 0.7413069544364508,
+          "model": "XGBoost"
+        },
+        {
+          "macro_f1": 0.8629573500757739,
+          "accuracy": 0.8862559241706162,
+          "cohen_kappa": 0.7288498607838938,
+          "tss_macro": 0.6800559552358112,
+          "model": "RandomForest"
+        }
+      ],
+      "majority_baseline": {
+        "macro_f1": 0.39714285714285713,
+        "accuracy": 0.6587677725118484,
+        "cohen_kappa": 0.0,
+        "tss_macro": 0.0
+      },
+      "kind": "district",
+      "city": "Santo Domingo",
+      "n_test": 211,
+      "present_class_names": [
+        "CR",
+        "M"
+      ],
+      "shared_classes": [
+        "CR",
+        "M"
+      ],
+      "delta_f1": {
+        "transfer_f1_shared": 0.9189396849788705,
+        "base_model": "LogisticRegression",
+        "base_f1_shared": 0.9535411934751188,
+        "delta": -0.03460150849624832
+      }
+    }
+  },
+  "pooled_per_city": {
+    "Guatemala": {
+      "n_test": 971,
+      "present_labels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "models": {
+        "LogisticRegression": {
+          "macro_f1": 0.42535651645230166
+        },
+        "RandomForest": {
+          "macro_f1": 0.4358193544287711
+        },
+        "XGBoost": {
+          "macro_f1": 0.432457338395172
+        },
+        "CatBoost": {
+          "macro_f1": 0.4125714037232955
+        },
+        "HistGradientBoosting": {
+          "macro_f1": 0.4235198154232941
+        }
+      }
+    },
+    "San Jose": {
+      "n_test": 1354,
+      "present_labels": [
+        1,
+        2,
+        3
+      ],
+      "models": {
+        "LogisticRegression": {
+          "macro_f1": 0.6360424775765781
+        },
+        "RandomForest": {
+          "macro_f1": 0.682655786104062
+        },
+        "XGBoost": {
+          "macro_f1": 0.6847641183936516
+        },
+        "CatBoost": {
+          "macro_f1": 0.6636032796811456
+        },
+        "HistGradientBoosting": {
+          "macro_f1": 0.6066163307573246
+        }
+      }
+    },
+    "Santo Domingo": {
+      "n_test": 225,
+      "present_labels": [
+        1,
+        2
+      ],
+      "models": {
+        "LogisticRegression": {
+          "macro_f1": 0.8499194558797207
+        },
+        "RandomForest": {
+          "macro_f1": 0.773109243697479
+        },
+        "XGBoost": {
+          "macro_f1": 0.9515422718897317
+        },
+        "CatBoost": {
+          "macro_f1": 0.9107996548587953
+        },
+        "HistGradientBoosting": {
+          "macro_f1": 0.9192371198162196
+        }
+      }
+    }
+  },
+  "pooled_shared_with_city": {
+    "Guatemala": {
+      "shared_classes": [
+        "ADO",
+        "CR",
+        "M"
+      ],
+      "models": {
+        "LogisticRegression": 0.5671420219364022,
+        "RandomForest": 0.5810924725716948,
+        "XGBoost": 0.5766097845268959,
+        "CatBoost": 0.550095204964394,
+        "HistGradientBoosting": 0.5646930872310588
+      },
+      "city_best_model": "HistGradientBoosting",
+      "city_best_f1": 0.5996914116036374
+    },
+    "San Jose": {
+      "shared_classes": [
+        "CR",
+        "M",
+        "S"
+      ],
+      "models": {
+        "LogisticRegression": 0.6360424775765781,
+        "RandomForest": 0.682655786104062,
+        "XGBoost": 0.6847641183936516,
+        "CatBoost": 0.6636032796811456,
+        "HistGradientBoosting": 0.6066163307573246
+      },
+      "city_best_model": "RandomForest",
+      "city_best_f1": 0.7021753061784647
+    },
+    "Santo Domingo": {
+      "shared_classes": [
+        "CR",
+        "M"
+      ],
+      "models": {
+        "LogisticRegression": 0.8499194558797207,
+        "RandomForest": 0.773109243697479,
+        "XGBoost": 0.9515422718897317,
+        "CatBoost": 0.9107996548587953,
+        "HistGradientBoosting": 0.9192371198162196
+      },
+      "city_best_model": "LogisticRegression",
+      "city_best_f1": 0.9535411934751188
+    }
+  }
+}

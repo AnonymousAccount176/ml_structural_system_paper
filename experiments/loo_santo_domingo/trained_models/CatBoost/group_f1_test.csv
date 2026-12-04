@@ -1,0 +1,4 @@
+group_column,group_value,n,macro_f1,accuracy
+city,Santo Domingo,967,0.3927155574985593,0.7931747673216132
+dataset,ensanche_quisquella,756,0.38941082966908197,0.7870370370370371
+dataset,santo_domingo_center,211,0.5383395291201983,0.8151658767772512

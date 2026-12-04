@@ -1,0 +1,4 @@
+group_column,group_value,n,macro_f1,accuracy
+city,San Jose,1354,0.6338478305485377,0.9098966026587888
+dataset,mata_redonda,96,0.5436781609195401,0.875
+dataset,san_jose_sample,1258,0.641263491128972,0.9125596184419714

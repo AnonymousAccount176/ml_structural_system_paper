@@ -1,0 +1,22 @@
+\begin{tabular}{lrrrrr}
+\toprule
+ & & \multicolumn{2}{c}{Errors per 100 checked} & & \\
+\cmidrule(lr){3-4}
+Setting & Flagged & Flagged & Random & Errors found & Share (95\% CI) \\
+\midrule
+\multicolumn{6}{l}{\textit{Within-city (trained and tested in the same city)}} \\
+Guatemala City & 61 of 892 & 39 & 13 & 24 of 114 & 21\% [14, 29] \\
+San Jos\'e & 79 of 1354 & 42 & 5 & 33 of 74 & 45\% [34, 56] \\
+Santo Domingo & 11 of 225 & 73 & 5 & 8 of 11 & 73\% [43, 100] \\
+\midrule
+\multicolumn{6}{l}{\textit{Leave-one-city-out (trained on the other two cities)}} \\
+Guatemala City & 77 of 4451 & 47 & 8 & 36 of 375 & 10\% [6, 13] \\
+San Jos\'e & 1366 of 6736 & 58 & 24 & 793 of 1590 & 50\% [47, 53] \\
+Santo Domingo & 136 of 967 & 34 & 16 & 46 of 155 & 30\% [23, 37] \\
+\midrule
+\multicolumn{6}{l}{\textit{Single-district survey $\to$ larger-area survey, same city}} \\
+Guatemala City & 2181 of 4303 & 56 & 48 & 1211 of 2073 & 58\% [56, 61] \\
+San Jos\'e & 444 of 6176 & 46 & 7 & 203 of 448 & 45\% [41, 50] \\
+Santo Domingo & 3 of 211 & 33 & 9 & 1 of 19 & 5\% [0, 19] \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,34 @@
+\begin{tabular}{llrrrrr}
+\toprule
+ & & \multicolumn{2}{c}{Macro F1} & & & \\
+\cmidrule(lr){3-4}
+City & Model & Value & 95\% CI & Acc. & $\kappa$ & TSS \\
+\midrule
+Guatemala City & CatBoost & 0.60 & [0.47, 0.70] & 0.84 & 0.40 & 0.41 \\
+ & Hist.\ GB & \textbf{0.60} & [0.49, 0.70] & 0.88 & 0.45 & 0.36 \\
+ & Logistic Regression & 0.55 & [0.47, 0.63] & 0.86 & 0.40 & 0.36 \\
+ & Random Forest & 0.60 & [0.49, 0.69] & 0.87 & 0.41 & 0.37 \\
+ & XGBoost & 0.54 & [0.43, 0.66] & 0.84 & 0.35 & 0.32 \\
+ & Ensemble, mean prob. & 0.57 & [0.45, 0.67] & 0.86 & 0.40 & 0.35 \\
+ & Ensemble, vote & 0.61 & [0.50, 0.70] & 0.87 & 0.44 & 0.39 \\
+ & \emph{Majority / random} & \emph{0.31 / 0.33} & \emph{--} & \emph{0.87 / 0.76} & \emph{--} & \emph{--} \\
+\midrule
+San Jos\'e & CatBoost & 0.67 & [0.59, 0.73] & 0.94 & 0.50 & 0.43 \\
+ & Hist.\ GB & 0.61 & [0.54, 0.67] & 0.91 & 0.40 & 0.49 \\
+ & Logistic Regression & 0.65 & [0.58, 0.71] & 0.92 & 0.45 & 0.50 \\
+ & Random Forest & \textbf{0.70} & [0.63, 0.76] & 0.94 & 0.55 & 0.53 \\
+ & XGBoost & 0.64 & [0.57, 0.70] & 0.92 & 0.49 & 0.55 \\
+ & Ensemble, mean prob. & 0.68 & [0.61, 0.73] & 0.94 & 0.52 & 0.54 \\
+ & Ensemble, vote & 0.71 & [0.65, 0.77] & 0.95 & 0.56 & 0.54 \\
+ & \emph{Majority / random} & \emph{0.32 / 0.33} & \emph{--} & \emph{0.93 / 0.87} & \emph{--} & \emph{--} \\
+\midrule
+Santo Domingo & CatBoost & 0.93 & [0.90, 0.96] & 0.95 & 0.87 & 0.88 \\
+ & Hist.\ GB & 0.94 & [0.90, 0.97] & 0.96 & 0.88 & 0.84 \\
+ & Logistic Regression & \textbf{0.95} & [0.92, 0.98] & 0.96 & 0.91 & 0.87 \\
+ & Random Forest & 0.95 & [0.91, 0.97] & 0.96 & 0.89 & 0.91 \\
+ & XGBoost & 0.92 & [0.89, 0.96] & 0.94 & 0.85 & 0.87 \\
+ & Ensemble, mean prob. & 0.95 & [0.91, 0.98] & 0.96 & 0.90 & 0.90 \\
+ & Ensemble, vote & 0.94 & [0.90, 0.97] & 0.95 & 0.88 & 0.87 \\
+ & \emph{Majority / random} & \emph{0.42 / 0.50} & \emph{--} & \emph{0.72 / 0.60} & \emph{--} & \emph{--} \\
+\bottomrule
+\end{tabular}
