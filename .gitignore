@@ -9,8 +9,6 @@ dist/
 
 # Real datasets and the script that writes the public versions (local only).
 data_private/
-analysis/anonymize_data.py
-analysis/anonymize_repo.py
 logs/
 *.log
 
@@ -56,3 +54,8 @@ results_gba_only/tables/
 
 # Footprint indices of unsurveyed buildings, computed once by analysis/map_data.py
 cache/
+
+# Python and tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
